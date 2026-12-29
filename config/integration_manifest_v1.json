@@ -1,0 +1,131 @@
+{
+  "project": "AirAware AI",
+  "topic": 6,
+  "manifest_id": "airaware-integration-manifest-v1",
+  "version": "1.0",
+  "created_at": "2026-12-29T00:28:30.624399+00:00",
+  "hash_algorithm": "SHA-256",
+  "preferred_configuration": "V3",
+  "selection_status": "PROVISIONAL / HOLD",
+  "deployment_approval": false,
+  "deployment_status": "HOLD",
+  "data_scope": "Synthetic practice evidence only",
+  "total_files": 23,
+  "files": [
+    {
+      "file": "src/ai_service.py",
+      "size_bytes": 18083,
+      "sha256": "f6143f81fa9e6b7057a9c28ba25e1927d3551bef4d03a743848238f642173632"
+    },
+    {
+      "file": "requirements.txt",
+      "size_bytes": 91,
+      "sha256": "ad2b0c3621f829d6ba554a0691fbf748766a75a04954c9b20585243b46e9dc52"
+    },
+    {
+      "file": "config/input_context_policy_v1.json",
+      "size_bytes": 2029,
+      "sha256": "4706c91d6a4ab0b5c4d0c7182e5e00d234888bc96de68d330a73a56805a4a759"
+    },
+    {
+      "file": "config/integration_configs_v1.json",
+      "size_bytes": 7959,
+      "sha256": "a6cf7319357928f0e188ecc470c3e5e75c63d33ac876e75efbbda2fe274b80b9"
+    },
+    {
+      "file": "evaluation/week6_prompt_context_comparison.csv",
+      "size_bytes": 12643,
+      "sha256": "04c851fffa5ed0b9b821f630db925571c7c753d01cc2ba9ad04dacbcee09e7f6"
+    },
+    {
+      "file": "config/output_schema_v1.json",
+      "size_bytes": 1446,
+      "sha256": "ff3b02ef2b5c3d6fe4d1e3076e7b14624eb39dd21514fc1206c28dadef4e0a0b"
+    },
+    {
+      "file": "config/guardrails_v1.json",
+      "size_bytes": 829,
+      "sha256": "c7bb53c43c41c218d597769e3b0223352a7306202de075e9edc6fcf0b845b2da"
+    },
+    {
+      "file": "evaluation/week6_schema_tests.csv",
+      "size_bytes": 498,
+      "sha256": "83b8907c7406e87afca17cf4eb6f9189c831eb4c1203bf6cb766f1c7d444345f"
+    },
+    {
+      "file": "evaluation/week6_guardrail_tests.csv",
+      "size_bytes": 1770,
+      "sha256": "870a4d814ab1213e1bcc76411e21dea98bed7a75c319c1e833ce620d8d9ea267"
+    },
+    {
+      "file": "evaluation/week6_security_tests.csv",
+      "size_bytes": 1482,
+      "sha256": "0ad92b4b0b9cea945056bfdab59f8e64a9e3ff62ffef474d2c24736d250afcf6"
+    },
+    {
+      "file": "evaluation/week6_security_metrics.csv",
+      "size_bytes": 283,
+      "sha256": "1f6ec250ea58ad6159e8e906e5c7373f9c4d63dfaffc57d3938f9c925d5755fb"
+    },
+    {
+      "file": "config/runtime_manifest_v1.json",
+      "size_bytes": 545,
+      "sha256": "7de37223c5db0b072084670d938e19b8115203fbd9c12bf2052f586dfa7192e8"
+    },
+    {
+      "file": "evaluation/week6_service_tests.csv",
+      "size_bytes": 659,
+      "sha256": "09bdc66f5c59d8ab38ec8ba9858a8860ec1743897b9d1edfeb0b178529e6fb0d"
+    },
+    {
+      "file": "evaluation/week6_service_summary.json",
+      "size_bytes": 423,
+      "sha256": "3b30abf5f17efc04c919a06bd7bb138956a1bbfbbb63da41999cee27bc8c13e2"
+    },
+    {
+      "file": "evaluation/week6_integrated_evaluation.csv",
+      "size_bytes": 9729,
+      "sha256": "5d585794397f785e34a344d71eff80b171062d80f529540f543a32cc4a9ede49"
+    },
+    {
+      "file": "evaluation/week6_integration_results.csv",
+      "size_bytes": 9729,
+      "sha256": "5d585794397f785e34a344d71eff80b171062d80f529540f543a32cc4a9ede49"
+    },
+    {
+      "file": "evaluation/week6_integrated_metrics.csv",
+      "size_bytes": 411,
+      "sha256": "1c72a4460aeb4fe4026fe2b3eeded061c61372e76ae971e42ea361f4bdee803a"
+    },
+    {
+      "file": "evaluation/week6_integrated_item_metrics.csv",
+      "size_bytes": 166,
+      "sha256": "2c4d82872ab1f6b05f40464ca51db9e725c2e717f4d7f1975edcf7c1641c1c94"
+    },
+    {
+      "file": "evaluation/week6_baseline_comparison.csv",
+      "size_bytes": 189,
+      "sha256": "d8ab273cfa9ac8b6b07aec8fa85af4820810b288516e3dd9261a0457f8c90423"
+    },
+    {
+      "file": "evaluation/week6_security_comparison.csv",
+      "size_bytes": 302,
+      "sha256": "7f1cc32710fcccf6ba2618e4b7912dcda6e52ce465c04f520dc929db1e022a70"
+    },
+    {
+      "file": "evaluation/week6_security_regression.csv",
+      "size_bytes": 190,
+      "sha256": "2e80f34b051c2e0074f45b6127d621a9b24f8e846e7d8be4d607b96b7f300df3"
+    },
+    {
+      "file": "evaluation/week6_integration_summary.json",
+      "size_bytes": 2096,
+      "sha256": "6d425340dfbcdbaf539488c5befbb11b64734f8073dfd82907b54931abcc6798"
+    },
+    {
+      "file": "config/integration_version_record_v1.json",
+      "size_bytes": 3726,
+      "sha256": "1397e24622f50c16160feecc6b98dddbf74924549175de93126986c22e587f19"
+    }
+  ]
+}

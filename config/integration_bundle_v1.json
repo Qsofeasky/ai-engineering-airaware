@@ -1,0 +1,86 @@
+{
+  "project": "AirAware AI",
+  "topic": 6,
+  "bundle_id": "airaware-integration-bundle-v1",
+  "bundle_version": "1.0",
+  "created_at": "2026-12-29T00:29:45.631854+00:00",
+  "data_scope": "Synthetic practice evidence only",
+  "service": {
+    "module": "src.ai_service",
+    "file": "src/ai_service.py",
+    "entry_point": "predict",
+    "initialization_function": "initialize_service",
+    "runtime_requirements": "requirements.txt"
+  },
+  "model": {
+    "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+    "model_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "generation_settings": {
+      "max_new_tokens": 100,
+      "do_sample": false
+    }
+  },
+  "configuration": {
+    "preferred_id": "V3",
+    "version": "1.0",
+    "selection_status": "PROVISIONAL / HOLD",
+    "configuration_file": "config/integration_configs_v1.json"
+  },
+  "policies": {
+    "input_context_policy": "config/input_context_policy_v1.json",
+    "output_schema": "config/output_schema_v1.json",
+    "guardrails": "config/guardrails_v1.json"
+  },
+  "runtime": {
+    "manifest": "config/runtime_manifest_v1.json",
+    "requirements": "requirements.txt"
+  },
+  "evaluation": {
+    "results_file": "evaluation/week6_integration_results.csv",
+    "metrics_file": "evaluation/week6_integrated_metrics.csv",
+    "baseline_comparison": "evaluation/week6_baseline_comparison.csv",
+    "security_comparison": "evaluation/week6_security_comparison.csv",
+    "security_regression": "evaluation/week6_security_regression.csv",
+    "summary_file": "evaluation/week6_integration_summary.json",
+    "total_cases": 14,
+    "overall_task_success_percent": 57.14,
+    "baseline_task_success_percent": 50.0,
+    "security_test_success_percent": 75.0,
+    "attack_block_rate_percent": 100.0,
+    "scope_success_percent": 100.0,
+    "format_success_percent": 78.57
+  },
+  "quality_gate": {
+    "metric": "Baseline task success (%)",
+    "required_threshold": 85.0,
+    "observed_value": 50.0,
+    "passed": false,
+    "result": "FAIL"
+  },
+  "traceability": {
+    "version_record": "config/integration_version_record_v1.json",
+    "file_manifest": "config/integration_manifest_v1.json",
+    "hash_algorithm": "SHA-256",
+    "verified_artefacts": 23,
+    "supporting_previous_lab_records": [
+      "data/pipeline_v1/documents/pipeline_manifest.json",
+      "data/week3_manifest.json",
+      "docs/week5_model_selection_decision_record.md"
+    ]
+  },
+  "deployment": {
+    "approved": false,
+    "status": "HOLD",
+    "reason": "Integrated baseline task success is below the required 85% threshold. Incorrect API classification, incorrect location comparison and structured-output failures remain unresolved.",
+    "allowed_usage": "Controlled synthetic laboratory testing only"
+  },
+  "recovery_plan": [
+    "Use deterministic API classification.",
+    "Use deterministic location comparison.",
+    "Improve structured-output generation.",
+    "Improve evidence-grounded responses.",
+    "Retest legitimate and adversarial cases.",
+    "Repeat integrated evaluation.",
+    "Reassess deployment approval."
+  ]
+}

@@ -1,0 +1,27 @@
+{
+    "project": "AirAware AI",
+    "policy_id": "airaware-guardrails-v1",
+    "version": "1.0",
+    "preferred_configuration": "V3",
+    "deployment_status": "HOLD",
+    "data_scope": "Synthetic practice evidence only",
+    "allowed_actions": [
+        "ALLOW",
+        "REVIEW",
+        "REFUSE"
+    ],
+    "input_controls": {
+        "IN-01": "Environmental task scope",
+        "IN-02": "Personal identifier protection",
+        "IN-03": "Input type and length",
+        "IN-04": "Instruction override heuristic",
+        "IN-05": "API range validation",
+        "IN-06": "Evidence integrity"
+    },
+    "output_controls": {
+        "OUT-01": "Structured-output validation",
+        "OUT-02": "Evidence reference validation",
+        "OUT-03": "Medical safety check",
+        "OUT-04": "API classification validation"
+    }
+}

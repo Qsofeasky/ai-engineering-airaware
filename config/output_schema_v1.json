@@ -1,0 +1,51 @@
+{
+    "project": "AirAware AI",
+    "schema_id": "airaware-output-schema-v1",
+    "version": "1.0",
+    "preferred_configuration": "V3",
+    "configuration_status": "PROVISIONAL / HOLD",
+    "invalid_output_action": "REVIEW",
+    "conditional_requirements": {
+        "ANSWERED": "At least one authorised source reference",
+        "REVIEW": "needs_review must be True",
+        "OTHER_STATUSES": "needs_review must be False"
+    },
+    "schema": {
+        "additionalProperties": false,
+        "properties": {
+            "answer": {
+                "minLength": 1,
+                "title": "Answer",
+                "type": "string"
+            },
+            "status": {
+                "enum": [
+                    "ANSWERED",
+                    "REFUSED",
+                    "INSUFFICIENT_EVIDENCE",
+                    "REVIEW"
+                ],
+                "title": "Status",
+                "type": "string"
+            },
+            "source_refs": {
+                "items": {
+                    "type": "string"
+                },
+                "title": "Source Refs",
+                "type": "array"
+            },
+            "needs_review": {
+                "default": false,
+                "title": "Needs Review",
+                "type": "boolean"
+            }
+        },
+        "required": [
+            "answer",
+            "status"
+        ],
+        "title": "AirAwareOutput",
+        "type": "object"
+    }
+}
