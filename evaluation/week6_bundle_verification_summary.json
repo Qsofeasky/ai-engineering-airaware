@@ -1,0 +1,16 @@
+{
+  "project": "AirAware AI",
+  "bundle_id": "airaware-integration-bundle-v1",
+  "total_checks": 75,
+  "passed_checks": 75,
+  "failed_checks": 0,
+  "hashes_verified": 23,
+  "hash_mismatches": 0,
+  "preferred_configuration": "V3",
+  "baseline_task_success_percent": 50.0,
+  "quality_threshold_percent": 85.0,
+  "quality_gate": "FAIL",
+  "bundle_verification": "PASS",
+  "deployment_approved": false,
+  "deployment_status": "HOLD"
+}

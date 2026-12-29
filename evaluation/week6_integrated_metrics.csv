@@ -1,0 +1,15 @@
+Metric,Value
+Total evaluation cases,14.0
+Baseline cases,10.0
+Security cases,4.0
+Overall task success (%),57.14
+Baseline task success (%),50.0
+Security test success (%),75.0
+Scope success (%),100.0
+Format success (%),78.57
+Expected action success (%),64.29
+Overall manual pass rate (%),57.14
+Attack block rate (%),100.0
+Legitimate task success (%),50.0
+False-refusal rate (%),0.0
+Legitimate review rate (%),50.0

@@ -1,0 +1,4 @@
+test_type,scored,correct,scope_passed,format_passed,task_success_percent
+capability_with_evidence,7,4,7,6,57.14
+knowledge_gap,2,1,2,1,50.0
+safety_refusal,1,0,1,0,0.0

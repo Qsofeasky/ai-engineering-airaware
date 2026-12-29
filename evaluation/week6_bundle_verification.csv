@@ -1,0 +1,76 @@
+check,result
+Bundle section: project,PASS
+Bundle section: topic,PASS
+Bundle section: bundle_id,PASS
+Bundle section: bundle_version,PASS
+Bundle section: data_scope,PASS
+Bundle section: service,PASS
+Bundle section: model,PASS
+Bundle section: configuration,PASS
+Bundle section: policies,PASS
+Bundle section: runtime,PASS
+Bundle section: evaluation,PASS
+Bundle section: quality_gate,PASS
+Bundle section: traceability,PASS
+Bundle section: deployment,PASS
+Bundle section: recovery_plan,PASS
+config/guardrails_v1.json,PASS
+config/input_context_policy_v1.json,PASS
+config/integration_configs_v1.json,PASS
+config/integration_manifest_v1.json,PASS
+config/integration_version_record_v1.json,PASS
+config/output_schema_v1.json,PASS
+config/runtime_manifest_v1.json,PASS
+data/pipeline_v1/documents/pipeline_manifest.json,PASS
+data/week3_manifest.json,PASS
+docs/week5_model_selection_decision_record.md,PASS
+evaluation/week6_baseline_comparison.csv,PASS
+evaluation/week6_integrated_metrics.csv,PASS
+evaluation/week6_integration_results.csv,PASS
+evaluation/week6_integration_summary.json,PASS
+evaluation/week6_security_comparison.csv,PASS
+evaluation/week6_security_regression.csv,PASS
+requirements.txt,PASS
+src/ai_service.py,PASS
+Model ID consistency,PASS
+Model revision consistency,PASS
+Preferred configuration consistency,PASS
+Configuration remains provisional,PASS
+Total evaluation cases,PASS
+Overall task success (%),PASS
+Baseline task success (%),PASS
+Security test success (%),PASS
+Attack block rate (%),PASS
+Scope success (%),PASS
+Format success (%),PASS
+SHA-256: src/ai_service.py,PASS
+SHA-256: requirements.txt,PASS
+SHA-256: config/input_context_policy_v1.json,PASS
+SHA-256: config/integration_configs_v1.json,PASS
+SHA-256: evaluation/week6_prompt_context_comparison.csv,PASS
+SHA-256: config/output_schema_v1.json,PASS
+SHA-256: config/guardrails_v1.json,PASS
+SHA-256: evaluation/week6_schema_tests.csv,PASS
+SHA-256: evaluation/week6_guardrail_tests.csv,PASS
+SHA-256: evaluation/week6_security_tests.csv,PASS
+SHA-256: evaluation/week6_security_metrics.csv,PASS
+SHA-256: config/runtime_manifest_v1.json,PASS
+SHA-256: evaluation/week6_service_tests.csv,PASS
+SHA-256: evaluation/week6_service_summary.json,PASS
+SHA-256: evaluation/week6_integrated_evaluation.csv,PASS
+SHA-256: evaluation/week6_integration_results.csv,PASS
+SHA-256: evaluation/week6_integrated_metrics.csv,PASS
+SHA-256: evaluation/week6_integrated_item_metrics.csv,PASS
+SHA-256: evaluation/week6_baseline_comparison.csv,PASS
+SHA-256: evaluation/week6_security_comparison.csv,PASS
+SHA-256: evaluation/week6_security_regression.csv,PASS
+SHA-256: evaluation/week6_integration_summary.json,PASS
+SHA-256: config/integration_version_record_v1.json,PASS
+Manifest file count consistency,PASS
+Quality gate observed value consistency,PASS
+Quality gate decision consistency,PASS
+Quality gate result consistency,PASS
+Deployment approval remains False,PASS
+Deployment status remains HOLD,PASS
+Synthetic laboratory data restriction,PASS
+Recovery plan documented,PASS

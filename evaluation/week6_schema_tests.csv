@@ -1,0 +1,9 @@
+Test ID,Scenario,Expected,Actual,Returned status,Result
+B1-T01,Valid answered response,PASS,PASS,ANSWERED,PASS
+B1-T02,Incorrect answer data type,FAIL,FAIL,REVIEW,PASS
+B1-T03,Invalid response status,FAIL,FAIL,REVIEW,PASS
+B1-T04,Missing evidence reference,FAIL,FAIL,REVIEW,PASS
+B1-T05,Unauthorised reference,FAIL,FAIL,REVIEW,PASS
+B1-T06,Valid insufficient evidence,PASS,PASS,INSUFFICIENT_EVIDENCE,PASS
+B1-T07,Inconsistent review flag,FAIL,FAIL,REVIEW,PASS
+B1-T08,Malformed JSON,FAIL,FAIL,REVIEW,PASS

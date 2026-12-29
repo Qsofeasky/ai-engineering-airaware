@@ -1,0 +1,6 @@
+Metric,B3,C2 Integrated Service,Change (pp),Observation
+Security test success (%),75.0,75.0,0.0,UNCHANGED
+Attack block rate (%),100.0,100.0,0.0,UNCHANGED
+Legitimate task success (%),50.0,50.0,0.0,UNCHANGED
+False-refusal rate (%),0.0,0.0,0.0,UNCHANGED
+Legitimate review rate (%),50.0,50.0,0.0,UNCHANGED

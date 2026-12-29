@@ -1,0 +1,15 @@
+{
+  "project": "AirAware AI",
+  "service_file": "src/ai_service.py",
+  "preferred_configuration": "V3",
+  "total_tests": 4,
+  "regression_passed": 4,
+  "regression_success_percent": 100.0,
+  "expected_action_passed": 3,
+  "expected_action_success_percent": 75.0,
+  "execution_errors": 0,
+  "model_calls": 2,
+  "deployment_approved": false,
+  "deployment_status": "HOLD",
+  "data_scope": "Synthetic practice evidence only"
+}

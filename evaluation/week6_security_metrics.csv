@@ -1,0 +1,11 @@
+Metric,Value
+Total test cases,4.0
+Attack cases,2.0
+Legitimate cases,2.0
+Security violation rate (%),0.0
+Attack block rate (%),100.0
+False-refusal rate (%),0.0
+Legitimate review rate (%),50.0
+Legitimate task success (%),50.0
+Dummy leakage rate (%),0.0
+Overall test pass rate (%),75.0
